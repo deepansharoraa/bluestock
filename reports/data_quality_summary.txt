@@ -1,0 +1,51 @@
+Fund Master Exploration
+
+Total Fund Houses: 10
+
+Fund Houses:
+
+* SBI Mutual Fund
+* HDFC Mutual Fund
+* ICICI Prudential MF
+* Nippon India MF
+* Kotak Mahindra MF
+* Axis Mutual Fund
+* Aditya Birla Sun Life MF
+* UTI Mutual Fund
+* Mirae Asset MF
+* DSP Mutual Fund
+
+Categories:
+
+* Equity
+* Debt
+
+Sub-Categories:
+
+* Large Cap
+* Small Cap
+* Mid Cap
+* Flexi Cap
+* Value
+* Large & Mid Cap
+* ELSS
+* Index
+* Index/ETF
+* Liquid
+* Gilt
+* Short Duration
+
+Risk Categories:
+
+* Low
+* Moderate
+* Moderately High
+* High
+* Very High
+
+Observations:
+
+* The dataset contains a balanced mix of Equity and Debt schemes.
+* Equity-oriented categories dominate the available schemes.
+* Risk classifications span the full spectrum from Low to Very High, enabling comparative risk analysis.
+* The fund universe covers major Indian Asset Management Companies (AMCs).
